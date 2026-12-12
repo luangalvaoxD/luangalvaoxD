@@ -31,8 +31,10 @@ Meu TCC mediu Text-to-SQL com dataset e gabarito: **96,1% de acurácia de execu�
 
 | Projeto | O que resolve | Stack |
 |---|---|---|
-| [**bi-conversacional-text-to-sql**](https://github.com/luangalvaoxD/bi-conversacional-text-to-sql) | Pergunta em português → SQL → resposta no WhatsApp, com avaliação reprodutível | Gemini 2.5 · Node.js · SQLite · n8n |
-| [**copiloto-compras-erp**](https://github.com/luangalvaoxD/copiloto-compras-erp) | Copiloto sobre ERP com agentes e ferramentas MCP somente leitura | Python · FastAPI · LangGraph · Qdrant |
+| [**escala-frente-de-loja**](https://github.com/luangalvaoxD/escala-frente-de-loja) | Escala de equipe de loja com cobertura por faixa do dia; IA sugere folga, regra valida | Vite · FastAPI · Python · Supabase |
+| [**copiloto-compras-erp**](https://github.com/luangalvaoxD/copiloto-compras-erp) | Consultas de compras (estoque, ruptura, promoção, fornecedor) por Telegram e extensão | Python · FastAPI · LangGraph · MCP · PostgreSQL |
+| [**relatorios-compras-telegram**](https://github.com/luangalvaoxD/relatorios-compras-telegram) | Relatórios em PDF com janela analisada e alerta de carga atrasada | Node.js · Python · PostgreSQL · PDF |
+| [**bi-conversacional-text-to-sql**](https://github.com/luangalvaoxD/bi-conversacional-text-to-sql) | Pergunta em português → SQL → resposta, com avaliação reprodutível | Gemini 2.5 · Node.js · SQLite · n8n |
 | [**loja-delivery-mcp**](https://github.com/luangalvaoxD/loja-delivery-mcp) | Agente de pedidos em que a regra de negócio fica no backend, não no modelo | n8n · Gemini · MCP · Express · PostgreSQL |
 | [**bot-atendimento-whatsapp**](https://github.com/luangalvaoxD/bot-atendimento-whatsapp) | Atendimento determinístico, sem LLM, testado ponta a ponta | Python · SQLite · Evolution API |
 
