@@ -1,0 +1,69 @@
+<div align="center">
+
+# Luan Galvão
+
+**Engenheiro de IA aplicada** — agentes, RAG e MCP rodando em produção no varejo.
+
+[![Portfólio](https://img.shields.io/badge/portfólio-luangalvaoxd.github.io-5eead4?style=flat-square&labelColor=0b0f16)](https://luangalvaoxd.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-dev--luan-0a66c2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0b0f16)](https://linkedin.com/in/dev-luan)
+[![Email](https://img.shields.io/badge/email-luangalvao.data@gmail.com-5eead4?style=flat-square&labelColor=0b0f16)](mailto:luangalvao.data@gmail.com)
+
+<sub>Arapiraca, AL · remoto ou presencial · aberto a vagas júnior/estágio em IA</sub>
+
+</div>
+
+---
+
+## O que eu faço
+
+Construo sistemas de IA que rodam no mundo real, não só em notebook. No setor de compras de uma rede de
+supermercados eu coloquei em operação:
+
+- **Agente de vendas no WhatsApp** — Gemini + PostgreSQL sobre dados de IBM DB2 em tempo real.
+- **Copiloto do ERP** — FastAPI + LangGraph + MCP + Qdrant, com planejador que decide entre estoque,
+  promoções e documentação, e resposta citando a fonte.
+- **Base vetorial de 6 lojas** — sincronização incremental DB2 → Supabase e busca semântica no Qdrant.
+
+Meu TCC mediu Text-to-SQL com dataset e gabarito: **96,1% de acurácia de execução** (49/51) —
+100% em consultas simples e médias, 81,8% em avançadas.
+
+## Projetos
+
+| Projeto | O que resolve | Stack |
+|---|---|---|
+| [**bi-conversacional-text-to-sql**](https://github.com/luangalvaoxD/bi-conversacional-text-to-sql) | Pergunta em português → SQL → resposta no WhatsApp, com avaliação reprodutível | Gemini 2.5 · Node.js · SQLite · n8n |
+| [**ciss-copiloto-compras**](https://github.com/luangalvaoxD/ciss-copiloto-compras) | Copiloto sobre ERP com agentes e ferramentas MCP somente leitura | Python · FastAPI · LangGraph · Qdrant |
+| [**loja-delivery-mcp**](https://github.com/luangalvaoxD/loja-delivery-mcp) | Agente de pedidos em que a regra de negócio fica no backend, não no modelo | n8n · Gemini · MCP · Express · PostgreSQL |
+| [**moura-delivery-bot**](https://github.com/luangalvaoxD/moura-delivery-bot) | Atendimento determinístico, sem LLM, testado ponta a ponta | Python · SQLite · Evolution API |
+
+## Ferramentas
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-0b0f16?style=flat-square&logo=python&logoColor=5eead4)
+![FastAPI](https://img.shields.io/badge/FastAPI-0b0f16?style=flat-square&logo=fastapi&logoColor=5eead4)
+![Node.js](https://img.shields.io/badge/Node.js-0b0f16?style=flat-square&logo=nodedotjs&logoColor=5eead4)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0b0f16?style=flat-square&logo=postgresql&logoColor=5eead4)
+![n8n](https://img.shields.io/badge/n8n-0b0f16?style=flat-square&logo=n8n&logoColor=5eead4)
+![Docker](https://img.shields.io/badge/Docker-0b0f16?style=flat-square&logo=docker&logoColor=5eead4)
+
+</div>
+
+**IA:** OpenAI · Gemini · LangGraph · RAG · Qdrant · MCP (Model Context Protocol) · tool calling ·
+engenharia de prompt · Text-to-SQL · avaliação de LLM
+**Dados:** SQL · PostgreSQL · Supabase · IBM DB2 · SQLite · Pandas · PySpark · Power BI · Looker Studio
+**Backend:** Python · FastAPI · Node.js/Express · APIs REST · webhooks · Redis · Java + Spring Boot (básico)
+**Automação:** n8n (certificação n8n102) · Evolution API · GLPI · ERP CISS · Git/GitHub
+
+## Formação
+
+- **Bacharelado em Sistemas de Informação** — UFAL, 2021–2026 · TCC em BI conversacional com Text-to-SQL
+- **Bootcamp Analista de Dados (480h)** — SoulCode / Martech, 2024
+- **n8n102 — Integrations: APIs & Workflows** — credencial oficial n8n, 2026
+- **Bootcamp Santander 2024 — Backend com Java (87h)**
+
+---
+
+<div align="center">
+<sub>Se algo aqui te interessou: <a href="mailto:luangalvao.data@gmail.com">luangalvao.data@gmail.com</a></sub>
+</div>
