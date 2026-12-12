@@ -8,7 +8,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-dev--luan-0a66c2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0b0f16)](https://linkedin.com/in/dev-luan)
 [![Email](https://img.shields.io/badge/email-luangalvao.data@gmail.com-5eead4?style=flat-square&labelColor=0b0f16)](mailto:luangalvao.data@gmail.com)
 
-<sub>Arapiraca, AL · remoto ou presencial · aberto a vagas júnior/estágio em IA</sub>
+<sub>Arapiraca, AL · remoto ou presencial · aberto a vagas em IA</sub>
 
 </div>
 
