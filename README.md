@@ -2,7 +2,7 @@
 
 # Luan Galvão
 
-**Desenvolvo projetos que aplicam software, automação e inteligência artificial à processos internos de empresas.**
+**Desenvolvo projetos que aplicam software, automação e inteligência artificial a processos internos de empresas.**
 
 [![Portfólio](https://img.shields.io/badge/portfólio-luangalvaoxd.github.io-5eead4?style=flat-square&labelColor=0b0f16)](https://luangalvaoxd.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-dev--luan-0a66c2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0b0f16)](https://linkedin.com/in/dev-luan)
@@ -55,7 +55,7 @@ Meu TCC mediu Text-to-SQL com dataset e gabarito: **96,1% de acurácia de execu�
 engenharia de prompt · Text-to-SQL · avaliação de LLM
 **Dados:** SQL · PostgreSQL · Supabase · banco legado · SQLite · Pandas · PySpark · Power BI · Looker Studio
 **Backend:** Python · FastAPI · Node.js/Express · APIs REST · webhooks · Redis · Java + Spring Boot (básico)
-**Automação:** n8n (certificação n8n102) · Evolution API · sistema de chamados · ERP de varejo · Git/GitHub
+**Automação:** n8n (certificação n8n102) · Evolution API · sistema de chamados · ERP · Git/GitHub
 
 ## Formação
 
