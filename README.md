@@ -38,6 +38,10 @@ Meu TCC mediu Text-to-SQL com dataset e gabarito: **96,1% de acurácia de execu�
 | [**loja-delivery-mcp**](https://github.com/luangalvaoxD/loja-delivery-mcp) | Agente de pedidos em que a regra de negócio fica no backend, não no modelo | n8n · Gemini · MCP · Express · PostgreSQL |
 | [**bot-atendimento-whatsapp**](https://github.com/luangalvaoxD/bot-atendimento-whatsapp) | Atendimento determinístico, sem LLM, testado ponta a ponta | Python · SQLite · Evolution API |
 
+**Outros repositórios:** [Controle de Gastos](https://github.com/luangalvaoxD/controleGastos) (app mobile em React Native) ·
+[Projeto final em equipe](https://github.com/luangalvaoxD/projeto_final_squad03) (dados em nuvem: GCP, AWS e Azure) ·
+[exercícios de fundamentos](https://github.com/luangalvaoxD?tab=repositories) (Java, POO, Node e Git).
+
 ## Ferramentas
 
 <div align="center">
