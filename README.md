@@ -64,10 +64,11 @@ engenharia de prompt · Text-to-SQL · avaliação de LLM
 
 ## Formação
 
-- **Bacharelado em Sistemas de Informação** — universidade pública, 2021–2026 · TCC em BI conversacional com Text-to-SQL
-- **Análise de Dados (480h)** — bootcamp, 2024
+- **Bacharelado em Sistemas de Informação** — Universidade Federal de Alagoas, 2021–2026 · TCC em BI conversacional com Text-to-SQL
+- **Técnico em Informática** — Instituto Federal de Alagoas, 2015–2019
+- **Análise de Dados** — formação prática, 2024 · Python, SQL, Power BI e Looker Studio
 - **n8n102 — Integrations: APIs & Workflows** — credencial oficial n8n, 2026
-- **Backend com Java (87h)**
+- **Backend com Java** — Spring Boot, Security e Design Patterns
 
 ---
 
