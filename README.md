@@ -2,7 +2,7 @@
 
 # Luan Galvão
 
-**Desenvolvo projetos que aplicam software, automação e inteligência artificial a processos internos de empresas.**
+**Construo sistemas de IA aplicada que já operam na rotina de uma rede de varejo — agentes, RAG e MCP sobre dados de ERP.**
 
 [![Portfólio](https://img.shields.io/badge/portfólio-luangalvaoxd.github.io-5eead4?style=flat-square&labelColor=0b0f16)](https://luangalvaoxd.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-dev--luan-0a66c2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0b0f16)](https://linkedin.com/in/dev-luan)
@@ -16,16 +16,17 @@
 
 ## O que eu faço
 
-Construo sistemas de IA que rodam no mundo real, não só em notebook. No setor de compras de uma rede de
-supermercados eu coloquei em operação:
+Trabalho com IA aplicada desde 2024, dentro da operação de uma rede de varejo. Não em prova de conceito:
+os sistemas abaixo estão em uso diário pelo time.
 
 - **Agente de vendas no WhatsApp** — Gemini + PostgreSQL sobre dados de banco legado em tempo real.
 - **Copiloto do ERP** — FastAPI + LangGraph + MCP + Qdrant, com planejador que decide entre estoque,
   promoções e documentação, e resposta citando a fonte.
+- **Relatórios de compras em PDF** entregues no Telegram, com data de carga e alerta de atraso.
 - **Base vetorial de várias lojas** — sincronização incremental da base legada para o Supabase e busca semântica no Qdrant.
 
-Meu TCC mediu Text-to-SQL com dataset e gabarito: **96,1% de acurácia de execução** (49/51) —
-100% em consultas simples e médias, 81,8% em avançadas.
+Onde existe número, a avaliação que gerou o número está publicada junto: o avaliador do BI conversacional é
+aberto, com dataset sintético, gabarito e CI.
 
 ## Projetos
 
