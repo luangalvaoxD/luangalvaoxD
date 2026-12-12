@@ -2,7 +2,7 @@
 
 # Luan Galvão
 
-**Desenvolvo projetos que aplicam software, automação e inteligência artificial a processos do varejo.**
+**Desenvolvo projetos que aplicam software, automação e inteligência artificial à processos internos de empresas.**
 
 [![Portfólio](https://img.shields.io/badge/portfólio-luangalvaoxd.github.io-5eead4?style=flat-square&labelColor=0b0f16)](https://luangalvaoxd.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-dev--luan-0a66c2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0b0f16)](https://linkedin.com/in/dev-luan)
