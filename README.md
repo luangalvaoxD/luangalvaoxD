@@ -39,7 +39,7 @@ Meu TCC mediu Text-to-SQL com dataset e gabarito: **96,1% de acurácia de execu�
 | [**bot-atendimento-whatsapp**](https://github.com/luangalvaoxD/bot-atendimento-whatsapp) | Atendimento determinístico, sem LLM, testado ponta a ponta | Python · SQLite · Evolution API |
 
 **Outros repositórios:** [Controle de Gastos](https://github.com/luangalvaoxD/controleGastos) (app mobile em React Native) ·
-[Projeto final em equipe](https://github.com/luangalvaoxD/projeto_final_squad03) (dados em nuvem: GCP, AWS e Azure) ·
+[API de gestão de conteúdo](https://github.com/luangalvaoxD/Sistema-de-Gest-o-de-Conteudo) (Node.js, Express e MongoDB) ·
 [exercícios de fundamentos](https://github.com/luangalvaoxD?tab=repositories) (Java, POO, Node e Git).
 
 ## Ferramentas
