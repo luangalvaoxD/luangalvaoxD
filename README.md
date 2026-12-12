@@ -32,9 +32,9 @@ Meu TCC mediu Text-to-SQL com dataset e gabarito: **96,1% de acurácia de execu�
 | Projeto | O que resolve | Stack |
 |---|---|---|
 | [**bi-conversacional-text-to-sql**](https://github.com/luangalvaoxD/bi-conversacional-text-to-sql) | Pergunta em português → SQL → resposta no WhatsApp, com avaliação reprodutível | Gemini 2.5 · Node.js · SQLite · n8n |
-| [**ciss-copiloto-compras**](https://github.com/luangalvaoxD/ciss-copiloto-compras) | Copiloto sobre ERP com agentes e ferramentas MCP somente leitura | Python · FastAPI · LangGraph · Qdrant |
+| [**copiloto-compras-erp**](https://github.com/luangalvaoxD/copiloto-compras-erp) | Copiloto sobre ERP com agentes e ferramentas MCP somente leitura | Python · FastAPI · LangGraph · Qdrant |
 | [**loja-delivery-mcp**](https://github.com/luangalvaoxD/loja-delivery-mcp) | Agente de pedidos em que a regra de negócio fica no backend, não no modelo | n8n · Gemini · MCP · Express · PostgreSQL |
-| [**moura-delivery-bot**](https://github.com/luangalvaoxD/moura-delivery-bot) | Atendimento determinístico, sem LLM, testado ponta a ponta | Python · SQLite · Evolution API |
+| [**bot-atendimento-whatsapp**](https://github.com/luangalvaoxD/bot-atendimento-whatsapp) | Atendimento determinístico, sem LLM, testado ponta a ponta | Python · SQLite · Evolution API |
 
 ## Ferramentas
 
@@ -53,14 +53,14 @@ Meu TCC mediu Text-to-SQL com dataset e gabarito: **96,1% de acurácia de execu�
 engenharia de prompt · Text-to-SQL · avaliação de LLM
 **Dados:** SQL · PostgreSQL · Supabase · IBM DB2 · SQLite · Pandas · PySpark · Power BI · Looker Studio
 **Backend:** Python · FastAPI · Node.js/Express · APIs REST · webhooks · Redis · Java + Spring Boot (básico)
-**Automação:** n8n (certificação n8n102) · Evolution API · GLPI · ERP CISS · Git/GitHub
+**Automação:** n8n (certificação n8n102) · Evolution API · GLPI · ERP de varejo · Git/GitHub
 
 ## Formação
 
 - **Bacharelado em Sistemas de Informação** — UFAL, 2021–2026 · TCC em BI conversacional com Text-to-SQL
-- **Bootcamp Analista de Dados (480h)** — SoulCode / Martech, 2024
+- **Análise de Dados (480h)** — bootcamp, 2024
 - **n8n102 — Integrations: APIs & Workflows** — credencial oficial n8n, 2026
-- **Bootcamp Santander 2024 — Backend com Java (87h)**
+- **Backend com Java (87h)**
 
 ---
 
