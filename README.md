@@ -19,10 +19,10 @@
 Construo sistemas de IA que rodam no mundo real, não só em notebook. No setor de compras de uma rede de
 supermercados eu coloquei em operação:
 
-- **Agente de vendas no WhatsApp** — Gemini + PostgreSQL sobre dados de IBM DB2 em tempo real.
+- **Agente de vendas no WhatsApp** — Gemini + PostgreSQL sobre dados de banco legado em tempo real.
 - **Copiloto do ERP** — FastAPI + LangGraph + MCP + Qdrant, com planejador que decide entre estoque,
   promoções e documentação, e resposta citando a fonte.
-- **Base vetorial de 6 lojas** — sincronização incremental DB2 → Supabase e busca semântica no Qdrant.
+- **Base vetorial de várias lojas** — sincronização incremental da base legada para o Supabase e busca semântica no Qdrant.
 
 Meu TCC mediu Text-to-SQL com dataset e gabarito: **96,1% de acurácia de execução** (49/51) —
 100% em consultas simples e médias, 81,8% em avançadas.
@@ -32,7 +32,7 @@ Meu TCC mediu Text-to-SQL com dataset e gabarito: **96,1% de acurácia de execu�
 | Projeto | O que resolve | Stack |
 |---|---|---|
 | [**escala-frente-de-loja**](https://github.com/luangalvaoxD/escala-frente-de-loja) | Escala Frente de Loja: escala de equipe de loja com cobertura por faixa do dia; IA sugere folga, regra valida | Vite · FastAPI · Python · Supabase |
-| [**copiloto-compras-erp**](https://github.com/luangalvaoxD/copiloto-compras-erp) | CISS Copiloto: consultas de compras (estoque, ruptura, promoção, fornecedor) por Telegram e extensão | Python · FastAPI · LangGraph · MCP · PostgreSQL |
+| [**copiloto-compras-erp**](https://github.com/luangalvaoxD/copiloto-compras-erp) | Copiloto de Compras: consultas de compras (estoque, ruptura, promoção, fornecedor) por Telegram e extensão | Python · FastAPI · LangGraph · MCP · PostgreSQL |
 | [**relatorios-compras-telegram**](https://github.com/luangalvaoxD/relatorios-compras-telegram) | Bot Telegram e relatórios: PDFs com janela analisada e alerta de carga atrasada | Node.js · Python · PostgreSQL · PDF |
 | [**bi-conversacional-text-to-sql**](https://github.com/luangalvaoxD/bi-conversacional-text-to-sql) | Pergunta em português → SQL → resposta, com avaliação reprodutível | Gemini 2.5 · Node.js · SQLite · n8n |
 | [**loja-delivery-mcp**](https://github.com/luangalvaoxD/loja-delivery-mcp) | Agente de pedidos em que a regra de negócio fica no backend, não no modelo | n8n · Gemini · MCP · Express · PostgreSQL |
@@ -53,13 +53,13 @@ Meu TCC mediu Text-to-SQL com dataset e gabarito: **96,1% de acurácia de execu�
 
 **IA:** OpenAI · Gemini · LangGraph · RAG · Qdrant · MCP (Model Context Protocol) · tool calling ·
 engenharia de prompt · Text-to-SQL · avaliação de LLM
-**Dados:** SQL · PostgreSQL · Supabase · IBM DB2 · SQLite · Pandas · PySpark · Power BI · Looker Studio
+**Dados:** SQL · PostgreSQL · Supabase · banco legado · SQLite · Pandas · PySpark · Power BI · Looker Studio
 **Backend:** Python · FastAPI · Node.js/Express · APIs REST · webhooks · Redis · Java + Spring Boot (básico)
-**Automação:** n8n (certificação n8n102) · Evolution API · GLPI · ERP de varejo · Git/GitHub
+**Automação:** n8n (certificação n8n102) · Evolution API · sistema de chamados · ERP de varejo · Git/GitHub
 
 ## Formação
 
-- **Bacharelado em Sistemas de Informação** — UFAL, 2021–2026 · TCC em BI conversacional com Text-to-SQL
+- **Bacharelado em Sistemas de Informação** — universidade pública, 2021–2026 · TCC em BI conversacional com Text-to-SQL
 - **Análise de Dados (480h)** — bootcamp, 2024
 - **n8n102 — Integrations: APIs & Workflows** — credencial oficial n8n, 2026
 - **Backend com Java (87h)**
