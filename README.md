@@ -2,7 +2,7 @@
 
 # Luan Galvão
 
-**Engenheiro de IA aplicada** — agentes, RAG e MCP rodando em produção no varejo.
+**Desenvolvo projetos que aplicam software, automação e inteligência artificial a processos do varejo.**
 
 [![Portfólio](https://img.shields.io/badge/portfólio-luangalvaoxd.github.io-5eead4?style=flat-square&labelColor=0b0f16)](https://luangalvaoxd.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-dev--luan-0a66c2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0b0f16)](https://linkedin.com/in/dev-luan)
@@ -31,9 +31,9 @@ Meu TCC mediu Text-to-SQL com dataset e gabarito: **96,1% de acurácia de execu�
 
 | Projeto | O que resolve | Stack |
 |---|---|---|
-| [**escala-frente-de-loja**](https://github.com/luangalvaoxD/escala-frente-de-loja) | Escala de equipe de loja com cobertura por faixa do dia; IA sugere folga, regra valida | Vite · FastAPI · Python · Supabase |
-| [**copiloto-compras-erp**](https://github.com/luangalvaoxD/copiloto-compras-erp) | Consultas de compras (estoque, ruptura, promoção, fornecedor) por Telegram e extensão | Python · FastAPI · LangGraph · MCP · PostgreSQL |
-| [**relatorios-compras-telegram**](https://github.com/luangalvaoxD/relatorios-compras-telegram) | Relatórios em PDF com janela analisada e alerta de carga atrasada | Node.js · Python · PostgreSQL · PDF |
+| [**escala-frente-de-loja**](https://github.com/luangalvaoxD/escala-frente-de-loja) | Escala Frente de Loja: escala de equipe de loja com cobertura por faixa do dia; IA sugere folga, regra valida | Vite · FastAPI · Python · Supabase |
+| [**copiloto-compras-erp**](https://github.com/luangalvaoxD/copiloto-compras-erp) | CISS Copiloto: consultas de compras (estoque, ruptura, promoção, fornecedor) por Telegram e extensão | Python · FastAPI · LangGraph · MCP · PostgreSQL |
+| [**relatorios-compras-telegram**](https://github.com/luangalvaoxD/relatorios-compras-telegram) | Bot Telegram e relatórios: PDFs com janela analisada e alerta de carga atrasada | Node.js · Python · PostgreSQL · PDF |
 | [**bi-conversacional-text-to-sql**](https://github.com/luangalvaoxD/bi-conversacional-text-to-sql) | Pergunta em português → SQL → resposta, com avaliação reprodutível | Gemini 2.5 · Node.js · SQLite · n8n |
 | [**loja-delivery-mcp**](https://github.com/luangalvaoxD/loja-delivery-mcp) | Agente de pedidos em que a regra de negócio fica no backend, não no modelo | n8n · Gemini · MCP · Express · PostgreSQL |
 | [**bot-atendimento-whatsapp**](https://github.com/luangalvaoxD/bot-atendimento-whatsapp) | Atendimento determinístico, sem LLM, testado ponta a ponta | Python · SQLite · Evolution API |
