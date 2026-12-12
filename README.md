@@ -31,7 +31,7 @@ Meu TCC mediu Text-to-SQL com dataset e gabarito: **96,1% de acurácia de execu�
 
 | Projeto | O que resolve | Stack |
 |---|---|---|
-| [**escala-frente-de-loja**](cases/escala-frente-de-loja.md) | Escala Frente de Loja: escala de equipe de loja com cobertura por faixa do dia; IA sugere folga, regra valida | Vite · FastAPI · Python · Supabase |
+| [**escala-frente-de-loja**](https://github.com/luangalvaoxD/escala-frente-de-loja) | Escala Frente de Loja: escala de equipe de loja com cobertura por faixa do dia; IA sugere folga, regra valida | Vite · FastAPI · Python · Supabase |
 | [**copiloto-compras-erp**](https://github.com/luangalvaoxD/copiloto-compras-erp) | Copiloto de Compras: consultas de compras (estoque, ruptura, promoção, fornecedor) por Telegram e extensão | Python · FastAPI · LangGraph · MCP · PostgreSQL |
 | [**relatorios-compras-telegram**](cases/relatorios-compras-telegram.md) | Bot Telegram e relatórios: PDFs com janela analisada e alerta de carga atrasada | Node.js · Python · PostgreSQL · PDF |
 | [**bi-conversacional-text-to-sql**](https://github.com/luangalvaoxD/bi-conversacional-text-to-sql) | Pergunta em português → SQL → resposta, com avaliação reprodutível | Gemini 2.5 · Node.js · SQLite · n8n |
